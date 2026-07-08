@@ -1,0 +1,21 @@
+# Core
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# LLM providers
+requests          # for Ollama HTTP API
+# transformers     # uncomment if running Gemma/Qwen locally via HF
+
+# Voice
+# SpeechRecognition
+# pyttsx3
+# pvporcupine      # wake word
+
+# Vision / Gesture
+# opencv-python
+# mediapipe
+
+# Utilities
+pytest

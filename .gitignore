@@ -1,0 +1,24 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Env
+.env
+*.env
+
+# Logs
+src/logs/*.log
+
+# Node (frontend, if added later)
+node_modules/
+/build
+/dist
+
+# OS
+.DS_Store
